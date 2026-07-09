@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap");
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar Container */
+.navbar {
+    width: 100%;
+    position: fixed;
+    top: 10px;
+    left: 0;
+    padding: 15px 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Logo Animation - Playful bounce */
+.logo img {
+    width: 180px;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.logo img:hover {
+    transform: scale(1.1) rotate(-3deg);
+    filter: drop-shadow(0 0 10px rgba(255, 203, 5, 0.5));
+}
+
+/* Nav Links - Merienda Font & Pokemon Colors */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 60px;
+    font-family: 'Merienda', cursive; /* Requested Font */
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.nav-links li {
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Hover: Pikachu Yellow Text with Logo Blue Shadow */
+.nav-links li:hover {
+    color: #ffcb05; 
+    text-shadow: 2px 2px 0px #2a75bb; /* Classic Pokemon Blue */
+    transform: translateY(-3px);
+}
+
+/* Navigation Buttons Container */
+.nav-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+/* Base Button Style - Rounded Pill Shape */
+.btn {
+    font-family: 'Merienda', cursive; /* Matching font for UI consistency */
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 800;
+    border-radius: 50px; /* Rounded pill shape fits the friendly Pokemon aesthetic */
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Bouncy animation */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Login Button - Clean Outline */
+.btn-outline {
+    background: rgba(0, 0, 0, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    border-color: white;
+    color: #2a75bb; /* Pokemon Blue */
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Sign Up Button - Iconic Yellow & Blue */
+.btn-fill {
+    background: #ffcb05; /* Pikachu Yellow */
+    border: 2px solid #ffcb05;
+    color: #2a75bb; /* Pokemon Blue */
+    box-shadow: 0 4px 15px rgba(255, 203, 5, 0.4);
+}
+
+.btn-fill:hover {
+    background: #ffdb4d; /* Slightly lighter yellow */
+    border-color: #ffdb4d;
+    color: #1b4b7a; /* Darker Blue */
+    box-shadow: 0 0 20px rgba(255, 203, 5, 0.7);
+    transform: scale(1.05) rotate(2deg); /* Playful tilt */
+}
